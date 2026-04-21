@@ -5,6 +5,7 @@ version: "1.0"
 generated_from: "arscontexta-v1.6"
 user-invocable: true
 context: fork
+model: sonnet
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Task
 argument-hint: "N [--parallel] [--batch id] [--type extract] [--dry-run] — N = number of tasks to process"
 ---
